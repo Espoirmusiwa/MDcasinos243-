@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDcasinos - Inscription</title>
+<style>
+body { background: #f0f0f0; display: flex; justify-content: center; align-items: center; min-height: 100vh; font-family: Arial, sans-serif; }
+.container {
+    background-color: #8B0000; padding: 30px; border-radius: 12px; width: 360px; color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3); text-align: center;
+}
+.logo { font-size: 2rem; font-weight: bold; margin-bottom: 25px; }
+.nav-buttons { display: flex; justify-content: space-around; margin-bottom: 25px; }
+.nav-buttons a {
+    padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold;
+    background-color: rgba(255,255,255,0.2); color: white; transition: 0.3s;
+}
+.nav-buttons a.active { background-color: #ffcccb; color: #8B0000; }
+.nav-buttons a:hover { opacity: 0.8; }
+form { display: flex; flex-direction: column; }
+form input { padding: 10px; margin-bottom: 15px; border-radius: 6px; border: 1px solid #ccc; font-size: 1rem; }
+form button { padding: 12px; background-color: #ffcccb; color: #8B0000; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; transition: 0.3s; }
+form button:hover { background-color: #ffa8a0; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">MDsite</div>
+
+    <div class="nav-buttons">
+        <a href="index.html">Connexion</a>
+        <a href="register.html" class="active">Inscription</a>
+    </div>
+<a href="index.html">Connexion</a>
+<a href="register.html" class="active">Inscription</a>
+    <form>
+        <input type="text" placeholder="Nom" required>
+        <input type="text" placeholder="Prénom" required>
+        <input type="tel" placeholder="Numéro de téléphone" required>
+        <input type="email" placeholder="Adresse email" required>
+        <input type="password" placeholder="Mot de passe" required>
+        <input type="password" placeholder="Confirmer le mot de passe" required>
+        <button type="submit">Valider</button>
+    </form>
+</div>
+
+</body>
+</html>
